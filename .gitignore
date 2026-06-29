@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Local Claude settings
+.claude/settings.local.json
+
+# Archives
+*.zip
+
+# iOS app template (tracked separately, not part of this repo)
+iOSAppTemplate/
+
+# Tuist / Xcode build artifacts
+**/Derived/
+*.xcuserstate
+xcuserdata/
+.build/
+DerivedData/
